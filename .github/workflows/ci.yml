@@ -18,3 +18,5 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python -m pytest -q
+      - name: real-data backtest reproduces from the committed prices
+        run: python scripts/real_backtest.py > /dev/null && git diff --exit-code results/real_backtest.json README.md

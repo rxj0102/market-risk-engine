@@ -64,13 +64,14 @@ class BacktestEngine:
                 out[i] = -weighted_quantile(windows[i], w, 1 - confidence)
             return out
         if method == "ewma":
-            # Recursive EWMA variance over the full series, sampled at window ends.
+            # Recursive EWMA variance: var[t] uses returns up to t-1, so it is the forecast
+            # for day t. Test days are estimation_window .. T-1.
             var = np.empty_like(returns)
             var[0] = returns[:estimation_window].var()
             lam = RISKMETRICS_LAMBDA
             for t in range(1, len(returns)):
                 var[t] = lam * var[t - 1] + (1 - lam) * returns[t - 1] ** 2
-            sigma = np.sqrt(var[estimation_window - 1 : -1])
+            sigma = np.sqrt(var[estimation_window:])
             return z * sigma
         raise ValueError(f"Unsupported method {method!r}; choose from {SUPPORTED_METHODS}")
 

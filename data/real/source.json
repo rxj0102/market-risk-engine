@@ -1,0 +1,19 @@
+{
+  "source": "Yahoo Finance chart API, adjusted close",
+  "downloaded": "2026-12-09",
+  "start": "2006-01-03",
+  "end": "2026-11-30",
+  "tickers": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "TLT",
+    "HYG",
+    "EEM",
+    "USO",
+    "VNQ",
+    "XLF"
+  ],
+  "sha256": "ec74ea33a29a11377d356775ef1fffa25484ce12fb3f1ee9e8d6fbbd9f1f82c9"
+}
