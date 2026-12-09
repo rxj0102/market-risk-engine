@@ -1,0 +1,1216 @@
+{
+ "source": {
+  "source": "Yahoo Finance chart API, adjusted close",
+  "downloaded": "2026-12-09",
+  "start": "2006-01-03",
+  "end": "2026-11-30",
+  "tickers": [
+   "SPY",
+   "QQQ",
+   "IWM",
+   "GLD",
+   "TLT",
+   "HYG",
+   "EEM",
+   "USO",
+   "VNQ",
+   "XLF"
+  ],
+  "sha256": "ec74ea33a29a11377d356775ef1fffa25484ce12fb3f1ee9e8d6fbbd9f1f82c9"
+ },
+ "sample": {
+  "first_return": "2007-04-12",
+  "last_return": "2026-11-30",
+  "days": 4941
+ },
+ "runs": {
+  "historical_250": {
+   "method": "historical",
+   "window": 250,
+   "first_test_day": "2008-04-09",
+   "days": 4691,
+   "exceptions": 67,
+   "expected": 46.91,
+   "rate": 0.0142827,
+   "kupiec_p": 0.00560561,
+   "cc_p": 3.69845e-05,
+   "worst_250": 13,
+   "worst_250_end": "2009-04-03",
+   "red_years": [
+    2008
+   ],
+   "mean_var_pct": 0.0247342,
+   "years": [
+    {
+     "year": 2008,
+     "days": 186,
+     "exceptions": 13,
+     "zone": "red",
+     "multiplier": 4.0
+    },
+    {
+     "year": 2009,
+     "days": 252,
+     "exceptions": 0,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2010,
+     "days": 252,
+     "exceptions": 1,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2011,
+     "days": 252,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2012,
+     "days": 250,
+     "exceptions": 0,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2013,
+     "days": 252,
+     "exceptions": 3,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2014,
+     "days": 252,
+     "exceptions": 3,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2015,
+     "days": 252,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2016,
+     "days": 252,
+     "exceptions": 2,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2017,
+     "days": 251,
+     "exceptions": 0,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2018,
+     "days": 251,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2019,
+     "days": 252,
+     "exceptions": 2,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2020,
+     "days": 253,
+     "exceptions": 8,
+     "zone": "yellow",
+     "multiplier": 3.75
+    },
+    {
+     "year": 2021,
+     "days": 252,
+     "exceptions": 1,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2022,
+     "days": 251,
+     "exceptions": 7,
+     "zone": "yellow",
+     "multiplier": 3.65
+    },
+    {
+     "year": 2023,
+     "days": 250,
+     "exceptions": 0,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2024,
+     "days": 252,
+     "exceptions": 4,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2025,
+     "days": 250,
+     "exceptions": 4,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2026,
+     "days": 229,
+     "exceptions": 4,
+     "zone": "green",
+     "multiplier": 3.0
+    }
+   ]
+  },
+  "parametric_normal_250": {
+   "method": "parametric_normal",
+   "window": 250,
+   "first_test_day": "2008-04-09",
+   "days": 4691,
+   "exceptions": 99,
+   "expected": 46.91,
+   "rate": 0.0211042,
+   "kupiec_p": 2.8309e-11,
+   "cc_p": 1.3083e-15,
+   "worst_250": 18,
+   "worst_250_end": "2009-04-03",
+   "red_years": [
+    2008,
+    2011,
+    2018,
+    2020
+   ],
+   "mean_var_pct": 0.0211183,
+   "years": [
+    {
+     "year": 2008,
+     "days": 186,
+     "exceptions": 17,
+     "zone": "red",
+     "multiplier": 4.0
+    },
+    {
+     "year": 2009,
+     "days": 252,
+     "exceptions": 1,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2010,
+     "days": 252,
+     "exceptions": 2,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2011,
+     "days": 252,
+     "exceptions": 10,
+     "zone": "red",
+     "multiplier": 4.0
+    },
+    {
+     "year": 2012,
+     "days": 250,
+     "exceptions": 0,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2013,
+     "days": 252,
+     "exceptions": 3,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2014,
+     "days": 252,
+     "exceptions": 6,
+     "zone": "yellow",
+     "multiplier": 3.5
+    },
+    {
+     "year": 2015,
+     "days": 252,
+     "exceptions": 7,
+     "zone": "yellow",
+     "multiplier": 3.65
+    },
+    {
+     "year": 2016,
+     "days": 252,
+     "exceptions": 4,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2017,
+     "days": 251,
+     "exceptions": 1,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2018,
+     "days": 251,
+     "exceptions": 12,
+     "zone": "red",
+     "multiplier": 4.0
+    },
+    {
+     "year": 2019,
+     "days": 252,
+     "exceptions": 3,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2020,
+     "days": 253,
+     "exceptions": 12,
+     "zone": "red",
+     "multiplier": 4.0
+    },
+    {
+     "year": 2021,
+     "days": 252,
+     "exceptions": 1,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2022,
+     "days": 251,
+     "exceptions": 9,
+     "zone": "yellow",
+     "multiplier": 3.85
+    },
+    {
+     "year": 2023,
+     "days": 250,
+     "exceptions": 0,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2024,
+     "days": 252,
+     "exceptions": 3,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2025,
+     "days": 250,
+     "exceptions": 4,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2026,
+     "days": 229,
+     "exceptions": 4,
+     "zone": "green",
+     "multiplier": 3.0
+    }
+   ]
+  },
+  "ewma_250": {
+   "method": "ewma",
+   "window": 250,
+   "first_test_day": "2008-04-09",
+   "days": 4691,
+   "exceptions": 99,
+   "expected": 46.91,
+   "rate": 0.0211042,
+   "kupiec_p": 2.8309e-11,
+   "cc_p": 1.16832e-10,
+   "worst_250": 13,
+   "worst_250_end": "2020-03-16",
+   "red_years": [
+    2020
+   ],
+   "mean_var_pct": 0.019446,
+   "years": [
+    {
+     "year": 2008,
+     "days": 186,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.65
+    },
+    {
+     "year": 2009,
+     "days": 252,
+     "exceptions": 1,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2010,
+     "days": 252,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2011,
+     "days": 252,
+     "exceptions": 6,
+     "zone": "yellow",
+     "multiplier": 3.5
+    },
+    {
+     "year": 2012,
+     "days": 250,
+     "exceptions": 4,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2013,
+     "days": 252,
+     "exceptions": 6,
+     "zone": "yellow",
+     "multiplier": 3.5
+    },
+    {
+     "year": 2014,
+     "days": 252,
+     "exceptions": 8,
+     "zone": "yellow",
+     "multiplier": 3.75
+    },
+    {
+     "year": 2015,
+     "days": 252,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2016,
+     "days": 252,
+     "exceptions": 3,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2017,
+     "days": 251,
+     "exceptions": 3,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2018,
+     "days": 251,
+     "exceptions": 7,
+     "zone": "yellow",
+     "multiplier": 3.65
+    },
+    {
+     "year": 2019,
+     "days": 252,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2020,
+     "days": 253,
+     "exceptions": 12,
+     "zone": "red",
+     "multiplier": 4.0
+    },
+    {
+     "year": 2021,
+     "days": 252,
+     "exceptions": 7,
+     "zone": "yellow",
+     "multiplier": 3.65
+    },
+    {
+     "year": 2022,
+     "days": 251,
+     "exceptions": 6,
+     "zone": "yellow",
+     "multiplier": 3.5
+    },
+    {
+     "year": 2023,
+     "days": 250,
+     "exceptions": 1,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2024,
+     "days": 252,
+     "exceptions": 6,
+     "zone": "yellow",
+     "multiplier": 3.5
+    },
+    {
+     "year": 2025,
+     "days": 250,
+     "exceptions": 4,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2026,
+     "days": 229,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    }
+   ]
+  },
+  "age_weighted_250": {
+   "method": "age_weighted",
+   "window": 250,
+   "first_test_day": "2008-04-09",
+   "days": 4691,
+   "exceptions": 68,
+   "expected": 46.91,
+   "rate": 0.0144958,
+   "kupiec_p": 0.00373251,
+   "cc_p": 3.00111e-05,
+   "worst_250": 9,
+   "worst_250_end": "2020-03-16",
+   "red_years": [],
+   "mean_var_pct": 0.0232359,
+   "years": [
+    {
+     "year": 2008,
+     "days": 186,
+     "exceptions": 6,
+     "zone": "yellow",
+     "multiplier": 3.75
+    },
+    {
+     "year": 2009,
+     "days": 252,
+     "exceptions": 0,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2010,
+     "days": 252,
+     "exceptions": 2,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2011,
+     "days": 252,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2012,
+     "days": 250,
+     "exceptions": 2,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2013,
+     "days": 252,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2014,
+     "days": 252,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2015,
+     "days": 252,
+     "exceptions": 4,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2016,
+     "days": 252,
+     "exceptions": 2,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2017,
+     "days": 251,
+     "exceptions": 1,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2018,
+     "days": 251,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2019,
+     "days": 252,
+     "exceptions": 3,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2020,
+     "days": 253,
+     "exceptions": 6,
+     "zone": "yellow",
+     "multiplier": 3.5
+    },
+    {
+     "year": 2021,
+     "days": 252,
+     "exceptions": 2,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2022,
+     "days": 251,
+     "exceptions": 7,
+     "zone": "yellow",
+     "multiplier": 3.65
+    },
+    {
+     "year": 2023,
+     "days": 250,
+     "exceptions": 1,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2024,
+     "days": 252,
+     "exceptions": 4,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2025,
+     "days": 250,
+     "exceptions": 4,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2026,
+     "days": 229,
+     "exceptions": 4,
+     "zone": "green",
+     "multiplier": 3.0
+    }
+   ]
+  },
+  "historical_500": {
+   "method": "historical",
+   "window": 500,
+   "first_test_day": "2009-04-06",
+   "days": 4441,
+   "exceptions": 54,
+   "expected": 44.41,
+   "rate": 0.0121594,
+   "kupiec_p": 0.161832,
+   "cc_p": 7.74553e-05,
+   "worst_250": 12,
+   "worst_250_end": "2020-06-11",
+   "red_years": [
+    2020
+   ],
+   "mean_var_pct": 0.0253405,
+   "years": [
+    {
+     "year": 2009,
+     "days": 188,
+     "exceptions": 0,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2010,
+     "days": 252,
+     "exceptions": 0,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2011,
+     "days": 252,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2012,
+     "days": 250,
+     "exceptions": 0,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2013,
+     "days": 252,
+     "exceptions": 2,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2014,
+     "days": 252,
+     "exceptions": 3,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2015,
+     "days": 252,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2016,
+     "days": 252,
+     "exceptions": 4,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2017,
+     "days": 251,
+     "exceptions": 0,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2018,
+     "days": 251,
+     "exceptions": 8,
+     "zone": "yellow",
+     "multiplier": 3.75
+    },
+    {
+     "year": 2019,
+     "days": 252,
+     "exceptions": 2,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2020,
+     "days": 253,
+     "exceptions": 10,
+     "zone": "red",
+     "multiplier": 4.0
+    },
+    {
+     "year": 2021,
+     "days": 252,
+     "exceptions": 0,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2022,
+     "days": 251,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2023,
+     "days": 250,
+     "exceptions": 0,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2024,
+     "days": 252,
+     "exceptions": 2,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2025,
+     "days": 250,
+     "exceptions": 6,
+     "zone": "yellow",
+     "multiplier": 3.5
+    },
+    {
+     "year": 2026,
+     "days": 229,
+     "exceptions": 2,
+     "zone": "green",
+     "multiplier": 3.0
+    }
+   ]
+  },
+  "parametric_normal_500": {
+   "method": "parametric_normal",
+   "window": 500,
+   "first_test_day": "2009-04-06",
+   "days": 4441,
+   "exceptions": 80,
+   "expected": 44.41,
+   "rate": 0.018014,
+   "kupiec_p": 1.40137e-06,
+   "cc_p": 6.69518e-11,
+   "worst_250": 16,
+   "worst_250_end": "2018-12-24",
+   "red_years": [
+    2018,
+    2020
+   ],
+   "mean_var_pct": 0.02153,
+   "years": [
+    {
+     "year": 2009,
+     "days": 188,
+     "exceptions": 1,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2010,
+     "days": 252,
+     "exceptions": 0,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2011,
+     "days": 252,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2012,
+     "days": 250,
+     "exceptions": 0,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2013,
+     "days": 252,
+     "exceptions": 2,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2014,
+     "days": 252,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2015,
+     "days": 252,
+     "exceptions": 7,
+     "zone": "yellow",
+     "multiplier": 3.65
+    },
+    {
+     "year": 2016,
+     "days": 252,
+     "exceptions": 7,
+     "zone": "yellow",
+     "multiplier": 3.65
+    },
+    {
+     "year": 2017,
+     "days": 251,
+     "exceptions": 0,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2018,
+     "days": 251,
+     "exceptions": 16,
+     "zone": "red",
+     "multiplier": 4.0
+    },
+    {
+     "year": 2019,
+     "days": 252,
+     "exceptions": 4,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2020,
+     "days": 253,
+     "exceptions": 13,
+     "zone": "red",
+     "multiplier": 4.0
+    },
+    {
+     "year": 2021,
+     "days": 252,
+     "exceptions": 0,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2022,
+     "days": 251,
+     "exceptions": 8,
+     "zone": "yellow",
+     "multiplier": 3.75
+    },
+    {
+     "year": 2023,
+     "days": 250,
+     "exceptions": 0,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2024,
+     "days": 252,
+     "exceptions": 2,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2025,
+     "days": 250,
+     "exceptions": 7,
+     "zone": "yellow",
+     "multiplier": 3.65
+    },
+    {
+     "year": 2026,
+     "days": 229,
+     "exceptions": 3,
+     "zone": "green",
+     "multiplier": 3.0
+    }
+   ]
+  },
+  "ewma_500": {
+   "method": "ewma",
+   "window": 500,
+   "first_test_day": "2009-04-06",
+   "days": 4441,
+   "exceptions": 94,
+   "expected": 44.41,
+   "rate": 0.0211664,
+   "kupiec_p": 7.63354e-11,
+   "cc_p": 2.78388e-10,
+   "worst_250": 13,
+   "worst_250_end": "2020-03-16",
+   "red_years": [
+    2020
+   ],
+   "mean_var_pct": 0.0178094,
+   "years": [
+    {
+     "year": 2009,
+     "days": 188,
+     "exceptions": 1,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2010,
+     "days": 252,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2011,
+     "days": 252,
+     "exceptions": 6,
+     "zone": "yellow",
+     "multiplier": 3.5
+    },
+    {
+     "year": 2012,
+     "days": 250,
+     "exceptions": 4,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2013,
+     "days": 252,
+     "exceptions": 6,
+     "zone": "yellow",
+     "multiplier": 3.5
+    },
+    {
+     "year": 2014,
+     "days": 252,
+     "exceptions": 8,
+     "zone": "yellow",
+     "multiplier": 3.75
+    },
+    {
+     "year": 2015,
+     "days": 252,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2016,
+     "days": 252,
+     "exceptions": 3,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2017,
+     "days": 251,
+     "exceptions": 3,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2018,
+     "days": 251,
+     "exceptions": 7,
+     "zone": "yellow",
+     "multiplier": 3.65
+    },
+    {
+     "year": 2019,
+     "days": 252,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2020,
+     "days": 253,
+     "exceptions": 12,
+     "zone": "red",
+     "multiplier": 4.0
+    },
+    {
+     "year": 2021,
+     "days": 252,
+     "exceptions": 7,
+     "zone": "yellow",
+     "multiplier": 3.65
+    },
+    {
+     "year": 2022,
+     "days": 251,
+     "exceptions": 6,
+     "zone": "yellow",
+     "multiplier": 3.5
+    },
+    {
+     "year": 2023,
+     "days": 250,
+     "exceptions": 1,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2024,
+     "days": 252,
+     "exceptions": 6,
+     "zone": "yellow",
+     "multiplier": 3.5
+    },
+    {
+     "year": 2025,
+     "days": 250,
+     "exceptions": 4,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2026,
+     "days": 229,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    }
+   ]
+  },
+  "age_weighted_500": {
+   "method": "age_weighted",
+   "window": 500,
+   "first_test_day": "2009-04-06",
+   "days": 4441,
+   "exceptions": 61,
+   "expected": 44.41,
+   "rate": 0.0137356,
+   "kupiec_p": 0.0178929,
+   "cc_p": 4.96202e-05,
+   "worst_250": 9,
+   "worst_250_end": "2020-03-16",
+   "red_years": [],
+   "mean_var_pct": 0.0217943,
+   "years": [
+    {
+     "year": 2009,
+     "days": 188,
+     "exceptions": 0,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2010,
+     "days": 252,
+     "exceptions": 2,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2011,
+     "days": 252,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2012,
+     "days": 250,
+     "exceptions": 2,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2013,
+     "days": 252,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2014,
+     "days": 252,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2015,
+     "days": 252,
+     "exceptions": 4,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2016,
+     "days": 252,
+     "exceptions": 2,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2017,
+     "days": 251,
+     "exceptions": 1,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2018,
+     "days": 251,
+     "exceptions": 5,
+     "zone": "yellow",
+     "multiplier": 3.4
+    },
+    {
+     "year": 2019,
+     "days": 252,
+     "exceptions": 3,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2020,
+     "days": 253,
+     "exceptions": 6,
+     "zone": "yellow",
+     "multiplier": 3.5
+    },
+    {
+     "year": 2021,
+     "days": 252,
+     "exceptions": 2,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2022,
+     "days": 251,
+     "exceptions": 7,
+     "zone": "yellow",
+     "multiplier": 3.65
+    },
+    {
+     "year": 2023,
+     "days": 250,
+     "exceptions": 1,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2024,
+     "days": 252,
+     "exceptions": 3,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2025,
+     "days": 250,
+     "exceptions": 4,
+     "zone": "green",
+     "multiplier": 3.0
+    },
+    {
+     "year": 2026,
+     "days": 229,
+     "exceptions": 4,
+     "zone": "green",
+     "multiplier": 3.0
+    }
+   ]
+  }
+ }
+}

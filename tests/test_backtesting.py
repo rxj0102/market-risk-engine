@@ -87,3 +87,16 @@ def test_traffic_light_report_is_consistent_for_other_windows():
                 assert rep["capital_add_on"] == 0.0
             if rep["traffic_light"] == "red":
                 assert rep["capital_add_on"] == 1.0
+
+
+def test_ewma_var_uses_the_previous_day_return():
+    """A shock on day t must raise the EWMA VaR for day t + 1, not t + 2."""
+    import numpy as np
+
+    from backtesting import BacktestEngine
+
+    r = np.full(600, 0.001)
+    r[550] = -0.10
+    v = BacktestEngine()._rolling_var(r, "ewma", 0.99, 500)  # aligned to days 500 .. 599
+    assert v[50] < 0.01  # day 550 cannot see its own return
+    assert v[51] > 0.05  # day 551 sees the shock
